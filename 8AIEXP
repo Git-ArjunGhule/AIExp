@@ -1,0 +1,23 @@
+# Simple Rule-Based Chatbot ( 8 EXPERIMENT )
+
+while True:
+    text = input("You: ").lower()
+
+    if text == "hi" or text == "hello":
+        print("Bot: Hello!")
+
+    elif text == "name":
+        print("Bot: I am a simple chatbot.")
+
+    elif text == "how are you":
+        print("Bot: I am fine.")
+
+    elif text == "course":
+        print("Bot: I know about Artificial Intelligence.")
+
+    elif text == "bye":
+        print("Bot: Goodbye!")
+        break
+
+    else:
+        print("Bot: Sorry, I don't understand.")
