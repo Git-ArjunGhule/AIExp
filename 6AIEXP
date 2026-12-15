@@ -1,0 +1,30 @@
+# DFS – Water Jug Problem ( 6 EXPERIMENT)
+
+visited = set()
+
+def dfs(x, y):
+    if (x, y) in visited:
+        return False
+
+    visited.add((x, y))
+    print((x, y))
+
+    if x == 2:
+        return True
+
+    a = min(x, 3-y)
+    b = min(y, 4-x)
+
+    states = [
+        (4, y), (x, 3),
+        (0, y), (x, 0),
+        (x-a, y+a), (x+b, y-b)
+    ]
+
+    for state in states:
+        if dfs(state[0], state[1]):
+            return True
+
+    return False
+
+dfs(0, 0)
